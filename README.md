@@ -24,7 +24,7 @@
 
 于是，我开始从前端逐渐向 **AI Agent、Skills 和 AI 创作工具**延伸。
 
-SevenWriter、SevenDesign、SevenVisual、SevenMediaStudio 和 SevenCompress，都是这个过程中不断尝试的结果。
+SevenWriter、SevenDesign、SevenVisual、Seven3DAvatar、SevenMediaStudio 和 SevenCompress，都是这个过程中不断尝试的结果。
 
 现在，我还在探索。
 
@@ -46,15 +46,16 @@ SevenWriter、SevenDesign、SevenVisual、SevenMediaStudio 和 SevenCompress，�
        │                 │                 │
   SevenWriter       SevenDesign      SevenMediaStudio
   SevenVisual                        SevenCompress
+  Seven3DAvatar
 
 ````
 目前，这套生态主要围绕四个方向：
 
 | 方向 | 项目 | 解决的问题 |
 | --- | --- | --- |
-| **Write** | [SevenWriter](https://github.com/CHANG7MING/SevenWriter) | 写作、改写、诊断与内容质量控制 |
-| **Design** | [SevenDesign](https://github.com/CHANG7MING/SevenDesign) | 产品设计、UI 构建与设计复审 |
-| **Visualize** | [SevenVisual](https://github.com/CHANG7MING/SevenVisual) | AI 视觉生成、角色一致性与空间控制 |
+| **Write** | [SevenWriter](https://github.com/CHANG7MING/SevenWriter) | 中文写作、改写、诊断与质量控制的 Skill |
+| **Design** | [SevenDesign](https://github.com/CHANG7MING/SevenDesign) | 面向前端团队与 Agent 的设计、实现与复审 Skill |
+| **Visualize** | [SevenVisual](https://github.com/CHANG7MING/SevenVisual) · [Seven3DAvatar](https://github.com/CHANG7MING/Seven3DAvatar) | 漫画墨线、角色一致性与 3D 头像管线 Skill |
 | **Process** | [SevenMediaStudio](https://github.com/CHANG7MING/SevenMediaStudio) · [SevenCompress](https://github.com/CHANG7MING/SevenCompress) | 媒体工作台、压缩与媒体处理 |
 
 这不是一个严格的产品矩阵。
@@ -93,6 +94,7 @@ SevenWriter、SevenDesign、SevenVisual、SevenMediaStudio 和 SevenCompress，�
 - AI 原生产品设计
 - 创意型 AI
 - 生成式视觉系统
+- 3D 头像与 Blender 管线
 - 结构化写作
 - 本地优先的创作工具
 - AI 输出质量控制
@@ -109,7 +111,8 @@ SevenWriter、SevenDesign、SevenVisual、SevenMediaStudio 和 SevenCompress，�
 
 接下来，我会继续从前端开发向 AI 与创作工具延伸。
 
-- **SevenMediaStudio** → 桌面端升级，以及更完整的媒体工作流
+- **SevenMediaStudio** → 原生 macOS 录制/剪辑、AI 助手与更完整的媒体工作流
+- **Seven3DAvatar** → 3D 头像的表情通道、配件与跨平台渲染
 - **SevenVideo** → AI 视频创作、剪辑、镜头编排与内容表达的skill
 - **SevenSocial** → 社交媒体封面、配图与内容视觉的skill
 - **SevenPresentation** → PPT 生成、设计与演示表达的skill
