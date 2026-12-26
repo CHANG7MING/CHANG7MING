@@ -12,6 +12,16 @@
 
 ---
 
+## Websites
+
+| 网站 | 简介 |
+| --- | --- |
+| [**SevenEditor**](https://chang7ming.github.io/SevenEditor/) | 开源的 Notion 风格富文本编辑器内核，含文档站与 [Playground](https://chang7ming.github.io/SevenEditor/playground/) |
+| [**SevenMe**](https://chang7ming.github.io/SevenMe/) | 个人站点：Skills、摄影与文章 |
+| [**Blog**](https://chang7ming.github.io/SevenMe/articles/) | 关于 AI 应用、Agent、多智能体编排与全栈工程的实践文章 · [RSS](https://chang7ming.github.io/SevenMe/feed.xml) |
+
+---
+
 ## About Me
 
 我是一名开发者。
