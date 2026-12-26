@@ -133,6 +133,19 @@ SevenWriter、SevenDesign、SevenVisual、Seven3DAvatar、SevenMediaStudio 和 S
 **Build, experiment, and keep evolving.**
 
 ---
+
+## Contribution Activity
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CHANG7MING/CHANG7MING/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CHANG7MING/CHANG7MING/output/github-contribution-grid-snake.svg">
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/CHANG7MING/CHANG7MING/output/github-contribution-grid-snake.svg">
+  </picture>
+</div>
+
+---
+
 <p align="center">
   <strong>CHANG7MING</strong>
 </p>
@@ -146,3 +159,7 @@ SevenWriter、SevenDesign、SevenVisual、Seven3DAvatar、SevenMediaStudio 和 S
   ·
   <a href="https://github.com/CHANG7MING?tab=repositories">Repositories</a>
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" width="100%"/>
+</div>
