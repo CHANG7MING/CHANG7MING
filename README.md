@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F720DB,100:FF6A00&height=220&section=header&text=CHANGAN-SE7EN&fontSize=64&fontColor=171817&animation=fadeIn&fontAlignY=38&desc=Building%20AI-native%20tools%20for%20creative%20work&descAlignY=58&descSize=18" width="100%" alt="CHANGAN-SE7EN" />
+  <img src="https://raw.githubusercontent.com/CHANG7MING/CHANG7MING/main/assets/header.svg" width="100%" alt="CHANGAN-SE7EN" />
 </p>
 <p align="center">
 <img src="https://img.shields.io/badge/AI%20Agent-Workflows-171817?style=flat-square&labelColor=d8ff47&color=171817" />
@@ -161,5 +161,5 @@ SevenWriter、SevenDesign、SevenVisual、Seven3DAvatar、SevenMediaStudio 和 S
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A00,100:F720DB&height=100&section=footer" width="100%"/>
+  <img src="https://raw.githubusercontent.com/CHANG7MING/CHANG7MING/main/assets/footer.svg" width="100%"/>
 </div>
